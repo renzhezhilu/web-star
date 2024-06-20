@@ -10,6 +10,18 @@
 
 
 
+# 实用
+
+[实时航班地图](https://www.flightradar24.com/)
+
+
+
+# 短信验证码
+
+https://quackr.io/
+
+https://sms-activate.org/
+
 # 正则
 
 [regex101](https://regex101.com/library?orderBy=RELEVANCE&search=html)
@@ -23,6 +35,10 @@
 [人工智能社区](https://huggingface.co/)
 
 [TensorFlow.js](https://www.tensorflow.org/)  JavaScript 进行机器学习开发的库
+
+[适合初学者的生成式人工智能](https://microsoft.github.io/generative-ai-for-beginners/)
+
+
 
 -----
 
@@ -63,6 +79,10 @@
 [medium.com](https://medium.com/tag/javascript) 文章
 
 [brutalist](https://brutalist.report/?limit=5) 内容聚合
+
+[joshwcomeau-css 进阶和在线工具](https://www.joshwcomeau.com/)
+
+
 
 ## 前端基础工具
 
@@ -156,6 +176,11 @@ kkk.forEach((d,index)=>{
 
 [openpeeps](https://www.openpeeps.com/) 人物插画
 
+[commercial-fonts](https://www.fontspace.com/commercial-fonts)
+[dafont]([xxx](https://www.dafont.com/top.php?page=4&l[]=1&text=Free+for+personal+use))
+字体
+
+
 ## APP截图
 
 https://mobbin.com/
@@ -191,6 +216,8 @@ https://refero.design/
 
 [statically](https://statically.io/)
 
+[staticfile.org](https://staticfile.org/) cn
+
  [jsdelivr](https://www.jsdelivr.com/)
 
 [githack](http://raw.githack.com/)
@@ -198,6 +225,8 @@ https://refero.design/
 
 
 ## 数据统计
+
+[🌟星链可视化](https://satellitemap.space/?constellation=starlink#)
 
 ##  数据格式
 
@@ -219,7 +248,7 @@ https://refero.design/
 
 [filesamples](https://filesamples.com/)
 
-
+https://pixabay.com/zh/ 免费图片视频音效
 
 ## 打赏平台
 
@@ -230,6 +259,8 @@ https://refero.design/
 [similarweb](https://www.similarweb.com/zh/)
 
 [semrush](https://zh.semrush.com/)
+
+[web-check](https://web-check.xyz/)
 
 
 
@@ -249,7 +280,7 @@ https://refero.design/
 
 [js-beautify](https://github.com/beautify-web/js-beautify)  js美化
 
-[css-js](https://tool.css-js.com/) 压缩, 美化, 加密, 解密
+[obfuscator](https://obfuscator.io/)
 
 [javascript-minifier](https://www.toptal.com/developers/javascript-minifier) 压缩 js ❤️
 
@@ -291,6 +322,12 @@ https://refero.design/
 
 [blockedinchina](https://www.comparitech.com/privacy-security-tools/blockedinchina/) 是否被墙
 
+[cdn ping](https://cloud.feitsui.com/cdn)
+
+[ipip](https://tools.ipip.net/newping.php) ❤️
+
+[ip信息查询 ipinfo.io](https://ipinfo.io/)
+
 # 商业组件
 
 [ej2](https://ej2.syncfusion.com/home/vue.html) 
@@ -319,7 +356,11 @@ https://refero.design/
 
 # 电子乐
 
-[dj.beatport.com](https://dj.beatport.com/genres/bass-club/top100)
+[dj.beatport.com](https://dj.beatport.com/genres/bass-club/top100) 综合
+
+[spotify](https://open.spotify.com/playlist/7nppx7uLgcmkZHg70HNfOk?si=7sp6l9E3QMmdiOjRh_KscQ&nd=1) [youtube](https://www.youtube.com/@TheMythOfNYX) TheMythOfNYX tech house
+
+[老游戏midi编曲文件](https://vgmusic.com/)
 
 # 文档
 
@@ -389,9 +430,9 @@ opencv
 
 [astrill](https://www.astrill.com) 贵（$150 1Y）稳如老狗 已测试
 
-[privadovpn](https://privadovpn.com/) 实惠（$50 2.3Y 活动价）稳定性尚可 已测试 
+[privadovpn](https://privadovpn.com/) ❤️ 实惠（$50 2.3Y 活动价）稳定性尚可 已测试 | 羊城 联通 已用1年 棒
 
-❤️ http://1.1.1.1/  Cloudflare WARP 免费还自动去广告 赞美Cloudflare👍
+http://1.1.1.1/  Cloudflare WARP 免费还自动去广告 赞美Cloudflare👍 已测试 ｜ 不稳定
 
 
 
