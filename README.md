@@ -15,6 +15,21 @@
 [实时航班地图](https://www.flightradar24.com/)
 
 
+# [huggingface](https://huggingface.co) 系列
+
+[E2/F5 TTS 克隆人声](https://huggingface.co/spaces/mrfakename/E2-F5-TTS)
+
+[OpenVoice 克隆人声](https://huggingface.co/spaces/myshell-ai/OpenVoice)
+
+[文字转语音生成方案 GPT-SoVITS](https://huggingface.co/spaces/Ailyth/Multi-voice-TTS-GPT-SoVITS)
+
+[随机ChatTTS](https://huggingface.co/spaces/Dzkaka/ChatTTS)
+
+[把人脸P到其他图 InstantID](https://huggingface.co/spaces/InstantX/InstantID)
+
+
+
+
 
 # 短信验证码
 
@@ -64,6 +79,7 @@ https://sms-activate.org/
 
 [打结](https://knots3d.com/knots/en_us/ALL)
 
+[动画图解算法教程](https://www.hello-algo.com/)
 
 
 ## 有价值的blog/社区
@@ -109,6 +125,8 @@ https://sms-activate.org/
 https://pixabay.com/
 
 [metatags](https://metatags.io/) 预览网址分享效果
+
+[tailwind 快捷样式](https://gradienty.codes/tailwind-text-gradients)
 
 ```javascript
 // icones 快速全选
@@ -177,17 +195,24 @@ kkk.forEach((d,index)=>{
 [openpeeps](https://www.openpeeps.com/) 人物插画
 
 [commercial-fonts](https://www.fontspace.com/commercial-fonts)
-[dafont]([xxx](https://www.dafont.com/top.php?page=4&l[]=1&text=Free+for+personal+use))
+[dafont](https://www.dafont.com/top.php?page=4&l[]=1&text=Free+for+personal+use)
+
+[free-font](https://github.com/jaywcjlove/free-font)
+
 字体
 
 
-## APP截图
+## APP截图 
 
 https://mobbin.com/
 
 https://uinotes.com/
 
 https://refero.design/
+
+## 游戏UI截图
+
+https://www.gameuidatabase.com/
 
 ## 发现产品
 
@@ -310,6 +335,8 @@ https://pixabay.com/zh/ 免费图片视频音效
 
 # ping
 
+[itdog.cn/ping](https://www.itdog.cn/ping)
+
 [17ce](http://www.17ce.com/)
 
 [pingdom](https://tools.pingdom.com/)
@@ -327,6 +354,8 @@ https://pixabay.com/zh/ 免费图片视频音效
 [ipip](https://tools.ipip.net/newping.php) ❤️
 
 [ip信息查询 ipinfo.io](https://ipinfo.io/)
+
+[精选CloudFlare ip](https://stock.hostmonit.com/CloudFlareYes)      [自选 IP使用 ](https://github.com/XIU2/CloudflareSpeedTest/issues/189)
 
 # 商业组件
 
@@ -348,11 +377,13 @@ https://pixabay.com/zh/ 免费图片视频音效
 
 [abuseipdb](https://www.abuseipdb.com/) ip域名警告
 
-# 电子书
+# PDF电子书
 
 [haodoo](https://www.haodoo.net/) 繁体
 
 [中国古典](https://ctext.org/)
+
+[中文不多可直接下载](pdfcoffee.com)
 
 # 电子乐
 
@@ -439,6 +470,7 @@ http://1.1.1.1/  Cloudflare WARP 免费还自动去广告 赞美Cloudflare👍 �
 # Game
 
 [nexusmods](https://www.nexusmods.com/games) mod
+[盗版仔游戏天堂](https://byrutgame.org/)
 
  # BBS论坛
 
