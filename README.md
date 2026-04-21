@@ -10,6 +10,36 @@
 
 
 
+# 域名体检
+
+[google官方检查](https://transparencyreport.google.com/safe-browsing/search)
+
+[sitecheck](https://sitecheck.sucuri.net/)  网站黑名单状态(不要进google黑名单就好)
+
+[check.spamhaus](https://check.spamhaus.org/) 邮箱黑名单
+
+[SSL服务器测试](https://www.ssllabs.com/ssltest/)
+
+[whois查询](https://whois.domaintools.com)
+
+[siteliner](https://www.siteliner.com)  重复内容、 失效链接、页面 (64) 相关域名 (4)
+
+# 网站信息
+
+[similarweb](https://www.similarweb.com/zh/)
+
+[semrush](https://zh.semrush.com/)
+
+[web-check](https://web-check.xyz/)
+
+
+
+
+
+
+
+
+
 # 实用
 
 [实时航班地图](https://www.flightradar24.com/)
@@ -119,6 +149,8 @@ https://sms-activate.org/
 [emojipedia](https://emojipedia.org/) moji表情大全
 
 [https://source.unsplash.com/random/800x600](https://source.unsplash.com/random/800x600) 随机图片
+
+https://avatar.vercel.sh/nmhh 随机渐变头像
 
 [ximg.es](https://ximg.es/600x400/ddd/aaa) 图片尺寸占位
 
@@ -279,14 +311,6 @@ https://pixabay.com/zh/ 免费图片视频音效
 
 [open collective](https://opencollective.com/shields)
 
-# 网站信息
-
-[similarweb](https://www.similarweb.com/zh/)
-
-[semrush](https://zh.semrush.com/)
-
-[web-check](https://web-check.xyz/)
-
 
 
 
@@ -334,6 +358,8 @@ https://pixabay.com/zh/ 免费图片视频音效
 
 
 # ping
+
+[查找您所在位置最快的 DNS 服务器](https://dnsspeedtest.online/)
 
 [itdog.cn/ping](https://www.itdog.cn/ping)
 
@@ -383,7 +409,7 @@ https://pixabay.com/zh/ 免费图片视频音效
 
 [中国古典](https://ctext.org/)
 
-[中文不多可直接下载](pdfcoffee.com)
+[中文不多可直接下载](https://pdfcoffee.com)
 
 # 电子乐
 
@@ -461,7 +487,13 @@ opencv
 
 [astrill](https://www.astrill.com) 贵（$150 1Y）稳如老狗 已测试
 
-[privadovpn](https://privadovpn.com/) ❤️ 实惠（$50 2.3Y 活动价）稳定性尚可 已测试 | 羊城 联通 已用1年 棒
+[privadovpn](https://privadovpn.com/) ❤️ 实惠（$50 2.3Y 活动 价）稳定性尚可 已测试 | 羊城 联通 已用1年 棒  ⚠️⚠️⚠️⚠️⚠️⚠️已扑街（2026.04.15）
+
+完全断网了怎么办？
+1. 用美区账号登录iPhone商店
+2. 搜索vpn app 逐个测试 一样要有免费流量的
+3. 现在换成 adguard-vpn 联通快1MB/s 移动较差100-200KB/s 电信未测试 应该更好 ，整体稳定性比之前的好，连上后断掉的情况很少， 约400/2年，先点开付款页面到结算界面假装要付款，然后关掉，不久就会有折扣邮件发来，用邮件里的折扣链接更便宜。
+
 
 http://1.1.1.1/  Cloudflare WARP 免费还自动去广告 赞美Cloudflare👍 已测试 ｜ 不稳定
 
