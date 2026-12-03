@@ -79,6 +79,8 @@ https://sms-activate.org/
 
 [人工智能社区](https://huggingface.co/)
 
+[BotsTest：具身智能模型与机器人学习资源](https://botstest.com/)
+
 [TensorFlow.js](https://www.tensorflow.org/)  JavaScript 进行机器学习开发的库
 
 [适合初学者的生成式人工智能](https://microsoft.github.io/generative-ai-for-beginners/)
